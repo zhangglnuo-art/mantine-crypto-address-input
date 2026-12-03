@@ -1,0 +1,70 @@
+{
+  "name": "mantine-crypto-address-input",
+  "version": "1.0.0",
+  "description": "Mantine v7/v8 React input component with deterministic multi-chain cryptocurrency address checksum, memo tag, and anti-poisoning validation.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test tests/index.test.mjs",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "mantine",
+    "mantine-extension",
+    "react",
+    "cryptocurrency",
+    "address-validator",
+    "checksum",
+    "web3",
+    "typescript"
+  ],
+  "author": "AllSwap Security Labs <zhangglnuo@gmail.com> (https://allswap.io)",
+  "license": "MIT",
+  "homepage": "https://allswap.io/tools/address-validator",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zhangglnuo-art/mantine-crypto-address-input.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zhangglnuo-art/mantine-crypto-address-input/issues"
+  },
+  "peerDependencies": {
+    "@mantine/core": ">=7.0.0",
+    "@mantine/hooks": ">=7.0.0",
+    "react": ">=18.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@mantine/core": {
+      "optional": true
+    },
+    "@mantine/hooks": {
+      "optional": true
+    },
+    "react": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@mantine/core": "^7.16.0",
+    "@mantine/hooks": "^7.16.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^18.3.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "typescript": "^5.7.0"
+  }
+}
